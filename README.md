@@ -17,8 +17,8 @@ Luego visita `http://localhost:4173`.
 - Textos y secciones: `index.html`
 - Colores, tipografía y responsive: `styles.css`
 - Animaciones, menú y formulario: `script.js`
-- Imágenes del portafolio: carpeta `assets/`
-- Logo transparente del header: `assets/alex-logo-white.png`
+- Imágenes del portafolio: archivos `.png` en la raíz del proyecto
+- Logo transparente del header: `alex-logo-white.png`
 
 ## Antes de publicar
 
